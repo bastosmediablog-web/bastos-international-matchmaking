@@ -1,0 +1,279 @@
+
+:root {
+  --gold: #d8b66a;
+  --dark: #171511;
+  --cream: #fbf8f1;
+  --white: #ffffff;
+  --muted: #6d685e;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--cream);
+  color: var(--dark);
+  line-height: 1.7;
+}
+
+header {
+  background: var(--dark);
+  color: white;
+  padding: 18px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.logo {
+  color: var(--gold);
+  font-size: 19px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: var(--gold);
+}
+
+.hero {
+  min-height: 570px;
+  background:
+    linear-gradient(90deg, rgba(0,0,0,.88), rgba(0,0,0,.48)),
+    url("2da09f93-3d75-43de-822f-dd29c5f142dc.jpeg")
+    center 35%/cover;
+  color: white;
+  display: flex;
+  align-items: center;
+  padding: 90px 8%;
+}
+
+.hero-content {
+  max-width: 760px;
+}
+
+.eyebrow {
+  color: var(--gold);
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.hero h1 {
+  font-size: clamp(38px, 6vw, 66px);
+  line-height: 1.15;
+  margin: 18px 0;
+}
+
+.hero h1 span {
+  color: var(--gold);
+}
+
+.hero p {
+  font-size: 18px;
+  max-width: 620px;
+  margin-bottom: 28px;
+}
+
+.btn {
+  display: inline-block;
+  background: var(--gold);
+  color: #111;
+  text-decoration: none;
+  padding: 13px 23px;
+  border-radius: 5px;
+  font-weight: bold;
+  margin: 8px 5px 0 0;
+}
+
+.btn:hover {
+  background: white;
+}
+
+.btn-outline {
+  background: transparent;
+  border: 1px solid var(--gold);
+  color: white;
+}
+
+section {
+  padding: 76px 8%;
+}
+
+.section-heading {
+  text-align: center;
+  max-width: 760px;
+  margin: 0 auto 40px;
+}
+
+.section-heading h2 {
+  font-size: 34px;
+  margin-bottom: 10px;
+}
+
+.section-heading p {
+  color: var(--muted);
+}
+
+.gold-line {
+  width: 65px;
+  height: 4px;
+  background: var(--gold);
+  margin: 15px auto;
+}
+
+.intro {
+  text-align: center;
+  max-width: 900px;
+  margin: auto;
+  font-size: 17px;
+}
+
+.founder-section {
+  background: white;
+}
+
+.founder-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 45px;
+  align-items: center;
+}
+
+.founder-photo {
+  width: 100%;
+  max-width: 440px;
+  display: block;
+  margin: auto;
+  border-radius: 8px;
+  border: 5px solid var(--gold);
+}
+
+.founder-text h2 {
+  font-size: 34px;
+  margin-bottom: 8px;
+}
+
+.founder-text h3 {
+  color: #98742f;
+  margin-bottom: 20px;
+}
+
+.founder-text p {
+  margin-bottom: 15px;
+}
+
+.packages {
+  background: #f0eadc;
+}
+
+.package-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 25px;
+}
+
+.package-card {
+  background: white;
+  border-radius: 8px;
+  padding: 32px 25px;
+  text-align: center;
+  border-top: 5px solid var(--gold);
+  box-shadow: 0 5px 20px rgba(0,0,0,.06);
+}
+
+.package-card h3 {
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+
+.price {
+  color: #98742f;
+  font-size: 30px;
+  font-weight: bold;
+  margin: 18px 0;
+}
+
+.package-card p {
+  color: var(--muted);
+}
+
+.package-card .btn {
+  margin-top: 18px;
+}
+
+.contact {
+  background: var(--dark);
+  color: white;
+  text-align: center;
+}
+
+.contact p {
+  margin: 12px 0;
+}
+
+.contact .section-heading p {
+  color: #ddd;
+}
+
+.cac {
+  color: var(--gold);
+  font-weight: bold;
+  margin-top: 25px;
+}
+
+footer {
+  background: #080808;
+  color: white;
+  text-align: center;
+  padding: 28px 7%;
+  font-size: 13px;
+}
+
+footer span {
+  color: var(--gold);
+}
+
+@media(max-width: 650px) {
+  header {
+    justify-content: center;
+    text-align: center;
+  }
+
+  nav {
+    justify-content: center;
+    gap: 13px;
+  }
+
+  .hero {
+    min-height: 520px;
+    padding: 65px 7%;
+  }
+
+  section {
+    padding: 60px 7%;
+  }
+}
