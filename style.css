@@ -62,7 +62,7 @@ nav a:hover {
   min-height: 570px;
   background:
     linear-gradient(90deg, rgba(0,0,0,.88), rgba(0,0,0,.48)),
-    url("2da09f93-3d75-43de-822f-dd29c5f142dc.jpeg")
+     url("./2da09f93-3d75-43de-822f-dd29c5f142dc.jpeg")
     center 35%/cover;
   color: white;
   display: flex;
